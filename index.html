@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="uz" data-bs-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SPORT MAGAZIN</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"></head>
+<body>
+<nav class="navbar navbar-expand-xxl sticky-top border-bottom bg-body"><div class="container">
+<a class="navbar-brand" href="#home"><span>SPORT</span> MAGAZIN</a>
+<div class="d-flex gap-1 order-xxl-3"><select id="lang" class="form-select form-select-sm" aria-label="Language"><option value="0">🇺🇿 O‘zbek</option><option value="1">🇬🇧 English</option><option value="2">🇷🇺 Русский</option></select>
+<button id="theme" class="btn btn-sm btn-outline-secondary" aria-label="Theme">🌓</button>
+<button id="cartBtn" class="btn btn-sm btn-warning">🛒 <b id="count">0</b></button>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button></div>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav mx-auto" id="nav"></ul></div></div></nav>
+<main class="container py-4" id="app"></main>
+<footer class="py-5"><div class="container" id="footer"></div></footer>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cart"><div class="offcanvas-header"><h2 class="h5" id="cTitle"></h2><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body" id="cBody"></div></div>
+<div class="modal fade" id="modal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h2 class="h5" id="mTitle"></h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="mBody"></div></div></div></div>
+<div id="zoom" hidden><img alt=""></div><div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,3 @@
+@media(max-width:767px){.hero{padding:30px 20px 200px;background-position:center bottom;background-size:50%}.btn{min-height:40px}.offcanvas{--bs-offcanvas-width:100%}}
+@media(max-width:420px){.navbar-brand{font-size:.9rem}#lang{max-width:80px}}
+@media(max-width:767px){.hero>.art{top:auto;bottom:0;width:100%;height:200px;-webkit-mask-image:none;mask-image:none}.sale>.art{opacity:.35;width:100%}}
